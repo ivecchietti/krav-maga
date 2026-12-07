@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Krav Maga y Defensa Personal en Saavedra, Buenos Aires | Academia Saitama</title>
+  <title>Krav Maga y Defensa Personal en Saavedra y Villa Urquiza | Academia Saitama</title>
 
   <meta
     name="description"
-    content="Clases de Krav Maga y defensa personal en Saavedra, Buenos Aires. Entrenamiento técnico y combate cuerpo a cuerpo para todos los niveles. Consultá por clases de prueba."
+    content="Academia Saitama: clases de Krav Magá infantil, defensa personal urbana y femenina y combate cuerpo a cuerpo en Saavedra y Villa Urquiza, Buenos Aires. Primera clase sin cargo."
   />
 
   <meta
@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" href="imagenes/logo-krav-maga.png?v=20" />
   <link rel="apple-touch-icon" href="imagenes/logo-krav-maga.png?v=20" />
 
-  <link rel="stylesheet" href="styles.css?v=20" />
+  <link rel="stylesheet" href="styles.css?v=21" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,8 +37,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_AR" />
   <meta property="og:site_name" content="Academia Saitama" />
-  <meta property="og:title" content="Academia Saitama | Krav Maga y Defensa Personal" />
-  <meta property="og:description" content="Clases de Krav Maga y defensa personal en Saavedra, Buenos Aires. Entrenamiento técnico y combate cuerpo a cuerpo para todos los niveles. Consultá por clases de prueba." />
+  <meta property="og:title" content="Academia Saitama | Combate Urbano y Defensa Personal" />
+  <meta property="og:description" content="Academia Saitama: clases de Krav Magá infantil, defensa personal urbana y femenina y combate cuerpo a cuerpo en Saavedra y Villa Urquiza, Buenos Aires. Primera clase sin cargo." />
   <meta property="og:url" content="https://academiasaitama.com.ar/" />
   <meta property="og:image" content="https://academiasaitama.com.ar/imagenes/logo-krav-maga.png" />
 
@@ -46,28 +46,65 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SportsActivityLocation",
-  "@id": "https://academiasaitama.com.ar/#academia",
-  "name": "Academia Saitama",
-  "alternateName": "Saitama Krav Maga",
-  "url": "https://academiasaitama.com.ar/",
-  "description": "Clases de Krav Maga y defensa personal en Saavedra, Buenos Aires. Entrenamiento técnico y combate cuerpo a cuerpo para todos los niveles. Consultá por clases de prueba.",
-  "image": "https://academiasaitama.com.ar/imagenes/logo-krav-maga.png",
-  "telephone": "+5491165651909",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Superí 4437",
-    "addressLocality": "Buenos Aires",
-    "addressRegion": "Ciudad Autónoma de Buenos Aires",
-    "addressCountry": "AR"
-  },
-  "sport": "Krav Maga",
-  "sameAs": [
-    "https://www.instagram.com/academia_saitama/"
-  ],
-  "hasMap": "https://maps.app.goo.gl/8AMyp7argxFjsy7f9"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://academiasaitama.com.ar/#academia",
+      "name": "Academia Saitama",
+      "alternateName": "Academia Saitama – Combate Urbano",
+      "url": "https://academiasaitama.com.ar/",
+      "description": "Academia Saitama: clases de Krav Magá infantil, defensa personal urbana y femenina y combate cuerpo a cuerpo en Saavedra y Villa Urquiza, Buenos Aires. Primera clase sin cargo.",
+      "logo": "https://academiasaitama.com.ar/imagenes/logo-krav-maga.png",
+      "telephone": "+5491165651909",
+      "sameAs": [
+        "https://www.instagram.com/academia_saitama/"
+      ]
+    },
+    {
+      "@type": "SportsActivityLocation",
+      "@id": "https://academiasaitama.com.ar/#sede-saavedra",
+      "name": "Academia Saitama – Sede Saavedra",
+      "url": "https://academiasaitama.com.ar/#sede-saavedra",
+      "image": "https://academiasaitama.com.ar/imagenes/logo-krav-maga.png",
+      "telephone": "+5491165651909",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Superí 4437",
+        "addressLocality": "Buenos Aires",
+        "addressRegion": "Ciudad Autónoma de Buenos Aires",
+        "addressCountry": "AR",
+        "postalCode": "C1430"
+      },
+      "parentOrganization": {
+        "@id": "https://academiasaitama.com.ar/#academia"
+      },
+      "sport": "Krav Maga",
+      "hasMap": "https://www.google.com/maps?cid=7165286154747306104"
+    },
+    {
+      "@type": "SportsActivityLocation",
+      "@id": "https://academiasaitama.com.ar/#sede-villa-urquiza",
+      "name": "Academia Saitama – Sede Villa Urquiza",
+      "url": "https://academiasaitama.com.ar/#sede-villa-urquiza",
+      "image": "https://academiasaitama.com.ar/imagenes/logo-krav-maga.png",
+      "telephone": "+5491165651909",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Franklin D. Roosevelt 5345",
+        "addressLocality": "Buenos Aires",
+        "addressRegion": "Ciudad Autónoma de Buenos Aires",
+        "addressCountry": "AR",
+        "postalCode": "C1405DEU"
+      },
+      "parentOrganization": {
+        "@id": "https://academiasaitama.com.ar/#academia"
+      },
+      "sport": "Krav Maga",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=C%C3%ADrculo+General+Urquiza%2C+Franklin+D.+Roosevelt+5345%2C+Buenos+Aires%2C+Argentina"
+    }
+  ]
 }
-  </script>
+</script>
 
 </head>
 
@@ -77,16 +114,16 @@
     <div class="logo">
       <img src="imagenes/logo-krav-maga.png?v=20" alt="Logo de Academia Saitama Krav Maga" />
       <div>
-        SAITAMA <span>KRAV MAGA</span>
+        SAITAMA <span>COMBATE URBANO</span>
       </div>
     </div>
 
     <nav>
       <a href="#inicio">Inicio</a>
       <a href="#entrenamiento">Entrenamiento</a>
-      <a href="#clases">Clases</a>
+      <a href="#clases">Disciplinas</a>
       <a href="#horarios">Horarios</a>
-      <a href="#ubicacion">Ubicación</a>
+      <a href="#ubicacion">Sedes</a>
       <a href="#contacto">Contacto</a>
     </nav>
   </header>
@@ -94,19 +131,22 @@
   <section class="hero" id="inicio">
     <div class="hero-content">
       <h1>
-        KRAV MAGA
-        <span>SAITAMA</span>
+        ACADEMIA SAITAMA
+        <span>COMBATE URBANO</span>
       </h1>
 
       <p>
-        Entrenamiento real. Defensa personal. Disciplina de combate.
-        Superá tus límites físicos y mentales con entrenamiento táctico
-        de alto rendimiento.
+        Formación integral en defensa personal, seguridad y combate real.
+        Entrenamientos para niños, jóvenes y adultos en Saavedra y Villa Urquiza.
       </p>
 
       <div class="hero-buttons">
         <a href="#contacto" class="btn-primary">EMPEZAR HOY</a>
-        <a href="#clases" class="btn-secondary">VER CLASES</a>
+        <a href="#horarios" class="btn-secondary">VER HORARIOS</a>
+      </div>
+
+      <div class="hero-promo">
+        TU PRIMERA CLASE ES SIN CARGO
       </div>
     </div>
   </section>
@@ -121,8 +161,7 @@
       </h2>
 
       <p>
-        Técnicas aplicadas a situaciones reales. Entrenamiento físico,
-        reacción bajo presión y preparación mental para escenarios de riesgo.
+        El Krav Magá es un sistema práctico de defensa personal orientado a la prevención y reacción ante situaciones reales de riesgo. Combinamos técnica, preparación física y control emocional en un ambiente de entrenamiento serio y cuidado.
       </p>
     </div>
 
@@ -141,92 +180,181 @@
 
   <section class="about" id="clases">
     <div class="about-content">
-      <h2>
-        ENTRENÁ COMO UN
-        <span>GUERRERO</span>
-      </h2>
-
+      <p class="section-label">NUESTRAS DISCIPLINAS</p>
+      <h2>¿QUÉ <span>ENTRENAMOS?</span></h2>
       <p>
-        En SAITAMA entrenamos fuerza física, velocidad mental
-        y técnicas reales de defensa personal utilizadas en
-        situaciones de combate y supervivencia.
+        Preparamos a niños, jóvenes y adultos para afrontar
+        situaciones de riesgo, desarrollar confianza y mejorar
+        sus capacidades físicas y mentales.
       </p>
+    </div>
 
-      <p>
-        Nuestro sistema está diseñado para desarrollar disciplina,
-        reacción, confianza y resistencia mediante entrenamientos
-        intensos y dinámicos.
-      </p>
+    <div class="disciplines-grid">
+
+      <article class="discipline-card">
+        <span class="discipline-number">01</span>
+        <h3>Krav Magá Infantil</h3>
+        <h4>Estrategia antibullying</h4>
+        <p>
+          Clases formativas para desarrollar disciplina, confianza,
+          habilidades físicas y herramientas de prevención del acoso
+          escolar de manera segura.
+        </p>
+      </article>
+
+      <article class="discipline-card">
+        <span class="discipline-number">02</span>
+        <h3>Defensa Personal</h3>
+        <h4>Urbana y femenina</h4>
+        <p>
+          Prevención de situaciones de riesgo, protección personal,
+          confianza, reflejos y control emocional. Entrenamiento
+          dinámico y cuidado, apto para todos los niveles.
+        </p>
+      </article>
+
+      <article class="discipline-card">
+        <span class="discipline-number">03</span>
+        <h3>Combate Cuerpo a Cuerpo</h3>
+        <h4>Entrenamiento integral</h4>
+        <p>
+          Una formación que combina Krav Magá, Sistema Keysi,
+          Muay Thai, Judo, Jiu-Jitsu y Esgrima Criolla.
+        </p>
+      </article>
+
+      <article class="discipline-card">
+        <span class="discipline-number">04</span>
+        <h3>Tiro Defensivo</h3>
+        <h4>Seguridad y responsabilidad</h4>
+        <p>
+          Capacitación enfocada en el manejo seguro,
+          la responsabilidad y los fundamentos de protección personal.
+          Consultá por disponibilidad.
+        </p>
+      </article>
+
     </div>
   </section>
 
   <section class="schedule-section" id="horarios">
     <p class="section-label">HORARIOS</p>
-
     <h2>Clases semanales</h2>
 
     <p class="schedule-intro">
-      Entrenamientos de Krav Maga en Academia Saitama para todos los niveles.
+      Elegí tu sede y encontrá el horario que mejor se adapte a vos.
     </p>
 
-    <div class="schedule-card">
-      <div class="schedule-days">
-        <span>Lunes</span>
-        <span>Miércoles</span>
-        <span>Viernes</span>
-      </div>
-
-      <div class="schedule-times">
-        <div class="time-box">
-          <small>Krav maga técnico</small>
-          <strong>19:30 - 20:40</strong>
+    <div class="venues-grid">
+      
+      <article class="venue-schedule">
+        <div class="venue-heading">
+          <h3>Sede Saavedra</h3>
+          <p>Club Estrella de Saavedra · Superí 4437</p>
         </div>
 
-        <div class="time-box">
-          <small>Combate cuerpo a cuerpo</small>
-          <strong>20:45 - 22:00</strong>
+        <div class="schedule-card">
+          <div class="schedule-days"><span>Lunes</span><span>Miércoles</span><span>Viernes</span></div>
+          <div class="schedule-times"><div class="time-box"><small>Krav Magá Infantil</small><strong>19:00 hs</strong></div><div class="time-box"><small>Krav Magá – Defensa Personal</small><strong>20:00 hs</strong></div><div class="time-box"><small>Combate Cuerpo a Cuerpo</small><strong>21:00 hs</strong></div></div>
         </div>
-      </div>
+
+        <a href="#sede-saavedra" class="btn-secondary">
+          VER UBICACIÓN
+        </a>
+      </article>
+    
+      <article class="venue-schedule">
+        <div class="venue-heading">
+          <h3>Sede Villa Urquiza</h3>
+          <p>Club Círculo General Urquiza · Av. Franklin D. Roosevelt 5345</p>
+        </div>
+
+        <div class="schedule-card">
+          <div class="schedule-days"><span>Martes</span><span>Jueves</span></div>
+          <div class="schedule-times"><div class="time-box"><small>Krav Magá &amp; Combate Cuerpo a Cuerpo</small><strong>19:00 hs</strong></div></div>
+        </div>
+
+        <a href="#sede-villa-urquiza" class="btn-secondary">
+          VER UBICACIÓN
+        </a>
+      </article>
+    
     </div>
 
-    <a href="#contacto" class="btn-primary schedule-btn">CONSULTAR CUPO</a>
+    <a href="#contacto" class="btn-primary schedule-btn">
+      CONSULTAR CUPO
+    </a>
   </section>
 
   <section class="location" id="ubicacion">
-    <p class="section-label">UBICACIÓN</p>
-
-    <h2>¿Dónde estamos?</h2>
-
+    <p class="section-label">UBICACIONES</p>
+    <h2>Nuestras sedes</h2>
     <p class="location-text">
-      Academia Saitama – Superí 4437, Ciudad Autónoma de Buenos Aires.
+      Entrená con nosotros en Saavedra y Villa Urquiza,
+      Ciudad Autónoma de Buenos Aires.
     </p>
 
-    <div class="map-container">
-      <iframe
-          title="Ubicación de Academia Saitama en Buenos Aires"
-        src="https://www.google.com/maps?q=Superi+4437+Buenos+Aires&output=embed"
-        allowfullscreen=""
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-    </div>
+    <div class="venues-grid">
+      
+      <article class="venue-location" id="sede-saavedra">
+        <h3>Sede Saavedra</h3>
+        <p>Club Estrella de Saavedra</p>
+        <p class="venue-address">Superí 4437, CABA</p>
 
-    <a
-      href="https://maps.app.goo.gl/8AMyp7argxFjsy7f9"
-      target="_blank"
-      class="btn-primary"
-    >
-      VER EN GOOGLE MAPS
-    </a>
+        <div class="map-container">
+          <iframe
+            title="Academia Saitama - Sede Saavedra"
+            src="https://www.google.com/maps?q=Krav+Maga+Argentina%2C+Super%C3%AD+4437%2C+Buenos+Aires%2C+Argentina&amp;output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <a href="https://www.google.com/maps?cid=7165286154747306104"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn-primary">
+          VER EN GOOGLE MAPS
+        </a>
+      </article>
+    
+      <article class="venue-location" id="sede-villa-urquiza">
+        <h3>Sede Villa Urquiza</h3>
+        <p>Club Círculo General Urquiza</p>
+        <p class="venue-address">Av. Franklin D. Roosevelt 5345, CABA</p>
+
+        <div class="map-container">
+          <iframe
+            title="Academia Saitama - Sede Villa Urquiza"
+            src="https://www.google.com/maps?q=C%C3%ADrculo+General+Urquiza%2C+Franklin+D.+Roosevelt+5345%2C+Buenos+Aires%2C+Argentina&amp;output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=C%C3%ADrculo+General+Urquiza%2C+Franklin+D.+Roosevelt+5345%2C+Buenos+Aires%2C+Argentina"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn-primary">
+          VER EN GOOGLE MAPS
+        </a>
+      </article>
+    
+    </div>
   </section>
 
   <section class="contact" id="contacto">
     <p class="section-label">CONTACTO</p>
 
     <h2>Empezá tu entrenamiento</h2>
+    <div class="free-class">
+      ¡TU PRIMERA CLASE ES SIN CARGO!
+    </div>
 
     <p>
-      Consultá disponibilidad, horarios y clases de prueba con Gonzalo Fernández.
+      Consultá disponibilidad, horarios e inscripciones con Gonzalo Fernández.
     </p>
 
     <div class="contact-buttons">
